@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+websockets
+git+https://github.com/openai/whisper.git
+mistralai
+edge-tts
+python-multipart
+soundfile
+aiofiles
+pydantic>=2.10.0
